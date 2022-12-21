@@ -1,5 +1,8 @@
 Welcome to the ASFW wiki!
 
+# How it runs?
+### Download it and open. :9
+
 # How it works? 
 
 ## commands in general main menu in shell: 
