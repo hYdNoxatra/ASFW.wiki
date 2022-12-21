@@ -3,8 +3,8 @@ Welcome to the ASFW wiki!
 # How it works? 
 
 ## commands in general main menu in shell: 
-1-sudo open_AssistantShell --> opens assistantshell
-2-exit -->exits application
+### 1-sudo open_AssistantShell --> opens assistantshell
+### 2-exit -->exits application
 
 ## commands in Linux_Desktop shell mode:
 ### 1-/search --> enter search mode
