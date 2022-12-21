@@ -1,7 +1,7 @@
 Welcome to the ASFW wiki!
 
 # How it runs?
-### Download it and open. :9
+### Download it and open python file. :9
 
 # How it works? 
 
@@ -14,6 +14,7 @@ Welcome to the ASFW wiki!
 ### 2-exit --> quit to main menu
 ### 3-git open --> opens github
 ### 4-itch open --> opens itch.io
+### 5-ai_makejoke --> makes secret joke. ;)
 
 ## command in search mode:
 ### you can search on google what do you want.
