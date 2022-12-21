@@ -23,3 +23,5 @@ Welcome to the ASFW wiki!
 
 ### Windows console maded using with python.
 ### Open source code console this mean -> you can develop it.
+
+![Consolegif](https://im4.ezgif.com/tmp/ezgif-4-4f4706eeba.gif)
